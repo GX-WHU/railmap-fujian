@@ -2,7 +2,7 @@
 
 在福建九个设区市的铁路地图上回放一天的列车运行。跟随一趟环闽列车，查看沿途车站的到发与站台占用，或比较同一时刻福州、福州南、厦门北和厦门的站场。
 
-**[下载 v1.0.0 离线包](https://github.com/XiangGao-WHU/railmap-fujian/releases/download/v1.0.0/railmap-fujian-v1.0.0.zip)** · [使用与数据说明](docs/使用与数据说明.md) · [数据下载与格式](docs/数据交换格式.md)
+**[下载 v1.0.0 离线包](https://github.com/GX-WHU/railmap-fujian/releases/download/v1.0.0/railmap-fujian-v1.0.0.zip)** · [使用与数据说明](docs/使用与数据说明.md) · [数据下载与格式](docs/数据交换格式.md)
 
 本项目免费提供。部分车次、站台和车型资料来自 [RailGo](https://api.railgo.dev/)。底图与轨道 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright/zh-CN)，地图数据库按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。
 
