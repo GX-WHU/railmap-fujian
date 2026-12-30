@@ -1,0 +1,245 @@
+{
+  "coords": {
+    "杭州东": [
+      120.2082,
+      30.29355
+    ],
+    "杭州南": [
+      120.29005,
+      30.17469
+    ],
+    "南昌": [
+      115.91482,
+      28.66529
+    ],
+    "南昌西": [
+      115.78771,
+      28.62573
+    ],
+    "苍南": [
+      120.40836,
+      27.53131
+    ],
+    "潮汕": [
+      116.58283,
+      23.5424
+    ],
+    "抚州": [
+      116.3473,
+      27.92214
+    ],
+    "赣州": [
+      114.96034,
+      25.82238
+    ],
+    "黄山北": [
+      118.26734,
+      29.81834
+    ],
+    "惠阳": [
+      114.48791,
+      22.78665
+    ],
+    "惠州": [
+      114.41049,
+      23.15392
+    ],
+    "吉安": [
+      115.01608,
+      27.10857
+    ],
+    "金华": [
+      119.63122,
+      29.11428
+    ],
+    "九江": [
+      116.00167,
+      29.70661
+    ],
+    "江山": [
+      118.63895,
+      28.77569
+    ],
+    "宁波": [
+      121.53266,
+      29.86463
+    ],
+    "南城": [
+      116.61106,
+      27.56713
+    ],
+    "南丰": [
+      116.59737,
+      27.28941
+    ],
+    "平阳": [
+      120.54084,
+      27.62922
+    ],
+    "庆元": [
+      118.95674,
+      27.61735
+    ],
+    "瑞安": [
+      120.57702,
+      27.76993
+    ],
+    "瑞金": [
+      116.05111,
+      25.86656
+    ],
+    "饶平": [
+      116.92834,
+      23.71409
+    ],
+    "上饶": [
+      118.00309,
+      28.49412
+    ],
+    "汕头": [
+      116.75243,
+      23.37469
+    ],
+    "深圳北": [
+      114.02395,
+      22.61204
+    ],
+    "婺源": [
+      117.87243,
+      29.2421
+    ],
+    "温州南": [
+      120.58161,
+      27.96928
+    ],
+    "于都": [
+      115.41149,
+      25.97858
+    ],
+    "玉山南": [
+      118.28811,
+      28.65008
+    ],
+    "鹰潭": [
+      117.02288,
+      28.23858
+    ],
+    "鹰潭北": [
+      117.03387,
+      28.30876
+    ],
+    "义乌": [
+      120.0387,
+      29.38084
+    ],
+    "潮安": [
+      116.69173,
+      23.47631
+    ],
+    "德兴": [
+      117.85524,
+      28.96044
+    ],
+    "丰城": [
+      115.78528,
+      28.18592
+    ],
+    "宁都": [
+      115.97014,
+      26.40325
+    ],
+    "石城东": [
+      116.34496,
+      26.30023
+    ],
+    "五府山": [
+      118.04098,
+      28.23261
+    ],
+    "弋阳": [
+      117.43972,
+      28.41425
+    ]
+  },
+  "pinyin": {
+    "福州": "fuzhou fz",
+    "福州南": "fuzhounan fzn",
+    "长乐东": "changledong cld",
+    "长乐": "changle cl",
+    "福清": "fuqing fq",
+    "连江": "lianjiang lj",
+    "罗源": "luoyuan ly",
+    "闽清北": "minqingbei mqb",
+    "平潭": "pingtan pt",
+    "永泰": "yongtai yt",
+    "福清西": "fuqingxi fqx",
+    "厦门北": "xiamenbei xmb",
+    "厦门": "xiamen xm",
+    "云霄": "yunxiao yx",
+    "诏安": "zhaoan za",
+    "漳州": "zhangzhou zz",
+    "角美": "jiaomei jm",
+    "龙山镇": "longshanzhen lsz",
+    "南靖": "nanjing nj",
+    "漳浦": "zhangpu zp",
+    "莆田": "putian pt",
+    "涵江": "hanjiang hj",
+    "仙游": "xianyou xy",
+    "晋江": "jinjiang jj",
+    "泉州": "quanzhou qz",
+    "惠安": "huian ha",
+    "泉港": "quangang qg",
+    "泉州东": "quanzhoudong qzd",
+    "泉州南": "quanzhounan qzn",
+    "安溪东": "anxidong axd",
+    "德化": "dehua dh",
+    "南安北": "nananbei nab",
+    "永春": "yongchun yc",
+    "长汀南": "changtingnan ctn",
+    "古田会址": "gutianhuizhi gthz",
+    "冠豸山": "guanzhaishan gzs",
+    "龙岩": "longyan ly",
+    "漳平西": "zhangpingxi zpx",
+    "冠豸山南": "guanzhaishannan gzn",
+    "上杭": "shanghang sh",
+    "双洋": "shuangyang sy",
+    "武平": "wuping wp",
+    "永定": "yongding yd",
+    "雁石南": "yanshinan ysn",
+    "建宁县北": "jianningxianbei jnxb",
+    "清流": "qingliu ql",
+    "三明北": "sanmingbei smb",
+    "三明": "sanming sm",
+    "泰宁": "taining tn",
+    "永安南": "yongannan yan",
+    "尤溪": "youxi yx",
+    "将乐": "jiangle jl",
+    "宁化": "ninghua nh",
+    "水茜": "shuixi sx",
+    "杨源": "yangyuan yy",
+    "大田北": "datianbei dtb",
+    "明溪": "mingxi mx",
+    "三元西": "sanyuanxi syx",
+    "福鼎": "fuding fd",
+    "宁德": "ningde nd",
+    "霞浦": "xiapu xp",
+    "福安": "fuan fa",
+    "古田北": "gutianbei gtb",
+    "屏南": "pingnan pn",
+    "太姥山": "taimushan tms",
+    "周宁": "zhouning zn",
+    "支提山": "zhitishan zts",
+    "南平市": "nanpingshi nps",
+    "松溪": "songxi sx",
+    "武夷山北": "wuyishanbei wysb",
+    "武夷山": "wuyishan wys",
+    "延平东": "yanpingdong ypd",
+    "延平": "yanping yp",
+    "延平西": "yanpingxi ypx",
+    "建瓯东": "jianoudong jod",
+    "建瓯": "jianou jo",
+    "建瓯西": "jianouxi jox",
+    "建阳": "jianyang jy",
+    "政和": "zhenghe zh"
+  }
+}

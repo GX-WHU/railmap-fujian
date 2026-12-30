@@ -1,0 +1,90 @@
+#scene,#scene canvas{position:absolute;inset:0;pointer-events:none}
+#scene{overflow:hidden}
+#stationMeta{padding:0 20px 11px;color:var(--muted);font-size:12px;line-height:1.75}
+#stationMeta button,#stationMeta a{color:var(--mint);text-decoration:none}
+#stationMeta button:hover,#stationMeta a:hover{text-decoration:underline}
+#stationMeta div{white-space:normal}
+#stationName{font-size:clamp(16px,1.6vw,25px);overflow:hidden;text-overflow:ellipsis;max-width:210px}
+#chooseStation{min-width:0}
+#stationTotal{flex:none}
+#picker button{white-space:normal;overflow-wrap:anywhere}
+#picker h3{padding:8px 10px;border-bottom:1px solid var(--line);letter-spacing:1px}
+#clearLine{position:absolute;top:94px;left:18px;padding:9px 12px;font-size:13px;font-weight:600;color:var(--mint)}
+#clearLine i:last-child svg{height:14px;width:14px}
+#lineList button{display:grid;grid-template-columns:10px 1fr auto 60px;width:100%;text-align:left;border-radius:0;padding:12px;border-bottom:1px solid var(--line)}
+#lineList button small{font-size:12px}#lineList strong{font-size:12px;text-align:right;color:var(--mint)}
+#lineList b{font-size:14px;white-space:normal}
+.cityStats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+.cityStats button{padding:10px;background:var(--light);color:var(--soft)}
+.cityStats b{color:var(--mint);font-family:var(--mono)}
+#layerMenu{overflow:auto;max-height:calc(100% - 110px)}
+#map .stationLegend i.noCall{border-color:var(--soft)}
+#boardGrid .bFaces b{font-size:10px}
+:root[data-theme=dark] .geoview .glass:not(#stopFollow),:root[data-theme=dark] #mapcredit{background:#0f2033f2;border-color:#2a4059;color:var(--soft)}
+:root[data-theme=dark] .geoview .glass:not(#stopFollow) button,:root[data-theme=dark] .geoview .maptools button.glass,:root[data-theme=dark] #mapcredit a,:root[data-theme=dark] .geoview .metrics span{color:var(--ink)}
+:root[data-theme=dark] .geoview #dwelling{color:#ffd083}:root[data-theme=dark] .geoview #moving{color:#60e3ca}
+:root[data-theme=dark] .geoview .glass button+button{border-color:var(--line)}
+@media(max-width:760px){
+ #clearLine{left:10px;top:80px;font-size:11px;padding:7px}
+ #stationMeta{padding-inline:15px}
+ #lineList button{padding-inline:4px;grid-template-columns:8px minmax(72px,1fr) auto 45px}
+ #lineList button small{font-size:10px;white-space:normal}
+ #lineList b{font-size:12px}
+}
+@media(max-width:440px){.cityStats button{font-size:12px}#clearLine{max-width:60%;white-space:normal}}
+
+#cities{position:absolute;left:20px;top:50%;transform:translateY(-45%);width:112px;padding:8px;overflow:hidden}
+#cities h3{font-size:12px;font-weight:500;text-align:center;color:var(--soft);padding:5px 0 10px;margin-bottom:3px;border-bottom:1px solid var(--line)}
+#cities button{display:flex;justify-content:space-between;width:100%;height:34px;padding:0 10px;font-size:13px;border:0!important}
+#cities button:hover{background:var(--light)}
+#cities small{font:12px var(--mono);color:var(--muted)}
+#circuits{margin:6px 0 20px;display:grid;gap:5px}
+#circuits button{display:flex;justify-content:space-between;align-items:center;background:var(--light);padding:11px 12px;font-size:13px}
+#circuits b{font:600 14px var(--mono);color:var(--mint)}
+#circuits button:hover{box-shadow:inset 0 0 0 1px var(--mint)}
+@media(max-width:1150px),(max-height:780px){#cities{display:none}}
+@media(max-width:420px){#circuits button{padding:10px 5px;font-size:12px}#circuits b{font-size:12px}}
+#tabs #nearby{font-size:12px;color:var(--mint)}
+#tabs #nearby{flex:1.38}
+#yardPass{border:1px solid #d8c6eb;background:#f6efff;color:#723499;font-size:12px;padding:4px 9px;line-height:1.45;font-weight:600;max-width:40%;overflow:hidden;white-space:nowrap}
+#yardPass:hover{background:#eadbf9}
+:root[data-theme=dark] #yardPass{background:#35234a;border-color:#724f91;color:#e4c1ff}
+#passLegend:before{content:"";display:block;background:#914fb0;clip-path:polygon(0 0,100% 50%,0 100%,25% 50%);width:12px;height:12px}
+#yardToMap{margin-left:auto}
+#passKinds{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+#examplePass{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#examplePass button{color:var(--mint);background:var(--light);padding:8px 10px;font-size:13px}
+#passKinds button,#passNext,#backPass{font-size:13px;padding:7px 10px;background:var(--light);color:var(--soft)}
+#passKinds button[aria-pressed=true]{color:white;background:#714098}
+#passNext{border:0;background:#714098;color:white}
+#passNext:disabled{opacity:.45}
+#passNext svg,#backPass svg{width:14px;height:14px}
+#backPass{margin-top:14px}
+#modal .passHelp{font-size:12px;margin:12px 0;color:var(--muted)}
+.passActions{flex-wrap:wrap;gap:7px}
+.passActions button{font-size:13px}
+.passDetail{gap:10px;flex-wrap:wrap}
+.passDetail strong.inside,.stationPasses .inside em{color:#813f9e}
+.passDetail strong.outside,.stationPasses .outside em{color:#4c57ad}
+.passDetail strong.near,.stationPasses .near em{color:var(--muted)}
+:root[data-theme=dark] .passDetail strong.inside,:root[data-theme=dark] .stationPasses .inside em{color:#dfafff}
+:root[data-theme=dark] .passDetail strong.outside,:root[data-theme=dark] .stationPasses .outside em{color:#afbbff}
+#passList.stationPasses em{display:inline;width:auto;height:auto;background:none;white-space:nowrap;border:0;box-shadow:none;font-style:normal;margin-right:1em;font-weight:600}
+#passList.stationPasses button{grid-template-columns:90px 120px 1fr}
+#passList.stationPasses .nextPass{background:var(--light);box-shadow:inset 3px 0 #9956bd}
+@media(max-width:900px){.yardHead{padding-block:4px;gap:6px}.yardKey{flex-wrap:wrap}}
+@media(max-width:680px){#yardCoverage{flex-basis:100%;text-align:left}.yardHead{gap:6px 10px}#yardPass{margin-left:auto;max-width:53%;font-size:11px}}
+@media(max-width:560px){#passList.stationPasses button{grid-template-columns:79px minmax(0,1fr)}#passKinds button,#passNext{font-size:11px;padding:6px 8px}.passActions button{font-size:12px;padding:7px}.rosterTools{gap:6px}#passFind{font-size:12px}.yardKey{gap:5px 8px}}
+#passList{position:relative;max-height:48dvh;overflow-y:auto;overscroll-behavior:contain}
+#passList button{width:100%;padding:10px 8px;display:grid;text-align:left;align-items:center;grid-template-columns:76px 118px 1fr;gap:5px 8px;border-radius:0;border-bottom:1px solid var(--line);font-size:13px}
+#passList time{color:var(--mint);font-variant-numeric:tabular-nums}
+#passList b{font:600 14px var(--mono)}
+#passList small{grid-column:2/-1;font-size:12px;color:var(--muted);white-space:normal}
+#passList span{white-space:normal}
+@media(max-width:560px){#passList button{grid-template-columns:70px 1fr;padding:9px 3px}#passList span{grid-column:2}#passList small{font-size:11px}#yardPass{white-space:nowrap;padding:2px}}
+
+/* Keep each station's evidence status accessible, also on narrow screens. */
+.yardHead #yardMeta{display:inline-flex;align-items:center;color:var(--mint);font-size:12px;line-height:1.5;padding:3px 7px;white-space:nowrap;background:var(--light);border-radius:5px}
+.yardHead #yardMeta::after{content:"›";margin-left:4px}
+#modal .yardSection{font-size:13px;background:var(--light);color:var(--ink);padding:8px 10px;line-height:1.8;border-radius:5px}
+@media(max-width:850px){.yardHead #yardMeta{font-size:11px}.yardHead{padding-block:5px}.yardFoot a{display:none}.yardFoot{min-height:26px}}
+@media(max-width:565px){.yardHead strong{display:none}.yardHead #yardMeta{font-size:10px;padding:2px 4px}#yardPass{font-size:10px;max-width:40%;text-overflow:ellipsis}.yardHead{column-gap:5px}#yardCoverage{font-size:10px}.yardFoot{font-size:10px}}

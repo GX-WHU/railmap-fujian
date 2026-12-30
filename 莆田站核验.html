@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>莆田站 · 逐车核验</title>
+<link rel="icon" href="web/mark.svg">
+<link rel="stylesheet" href="web/putian.css">
+<script defer src="web/putian-data.js"></script>
+<script defer src="web/putian.js"></script>
+</head>
+<body>
+<header><div><img src="web/mark.svg" width="34" height="34" alt=""><h1>福建铁路 <span>/</span> 莆田站</h1>
+<a href="站场核验.html#莆田">站场图</a><a href="docs/莆田逐车核验.csv" download>三版明细 ↓</a></div></header>
+<main>
+<section class="head">
+<div class="title"><h2>逐车核验</h2><span>PTS · 莆田市秀屿区</span><select id="day" aria-label="回放版本"></select><a class="button" id="demo">站台回放 ↗</a></div>
+<div id="stats"></div>
+<details id="sources">
+<summary>两场共 6 台 17 线，另有 3 条尽头式存车线　<span>查看判断依据</span></summary>
+<p>杭深场接入永莆线，3 台 10 线，使用 1–5 号面。甬广场为福厦高铁场，3 台 7 线，使用 6–10 号面。独立正线分别位于 3、4 号面和 7、8 号面之间。地图两场之间另有 3 股存车线。</p>
+<p>部分工程资料将新场记作 2 台 6 线。本图依据施工资料、地图上的 6 座站台轮廓和全部 10 个面号的使用记录采用扩建后规模。面号与股道编号分别处理。</p>
+<p>永莆线与杭深线经本站衔接。回放使用杭深场作为两线间的途经点，避免把客车显示为驶向东吴港。轨道地图按走廊示意，不能据此判断具体进路。</p>
+<p><a href="https://fjnews.fjsen.com/wap/2022-11/22/content_31184995.htm" target="_blank" rel="noreferrer">两场施工说明</a>　<a href="https://www.china-emu.cn/RailRoads/Station/?Station=莆田" target="_blank" rel="noreferrer">站场图</a>　<a href="https://pt.fjsen.com/xw/2013-06/06/content_11591115.htm" target="_blank" rel="noreferrer">向莆接轨</a>　<a href="https://www.openstreetmap.org/#map=17/25.35387/119.05706" target="_blank" rel="noreferrer">轨道地图</a>　<a href="docs/莆田站核验.md" target="_blank" rel="noreferrer">完整核验说明</a></p>
+</details>
+</section>
+<section class="panel">
+<div class="toolbar">
+<input type="search" id="search" aria-label="查找列车" placeholder="查车次、站名、线路或面号">
+<select id="kind" aria-label="停站或通过"><option value="">全部车次</option><option>停站</option><option>始发</option><option>终到</option><option>经停</option><option>通过</option></select>
+<select id="field" aria-label="站场"><option value="">两个站场</option><option>杭深场</option><option>甬广场</option></select>
+<select id="level" aria-label="核验情况"><option value="">全部记录</option><option>参考</option><option>相近</option><option>未定位</option><option>推算</option><option>时刻分歧</option><option>补录</option></select>
+<button id="reset">清除</button><strong role="status" id="result"></strong>
+</div>
+<p class="hint">到发为计划时间，紫色为推算通过。面号来自旧图对照，未取得当日实占股道。未定位的停站显示在回放的 M 行，展开车次可查具体原因。</p>
+<div class="scroll" tabindex="0"><table>
+<thead><tr><th>车次 / 始终站</th><th>性质</th><th>到达</th><th>开出</th><th>推算通过</th><th>场区 / 面号</th><th>面号依据</th><th>计划来源</th><th>定位</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-12-27",
+  "responses": {
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D6212&stationTelecode=FZS&date=20261226&kind=arrival": "8",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V232&stationTelecode=YGS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V104&stationTelecode=WAS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V104&stationTelecode=JYS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V104&stationTelecode=JVS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V104&stationTelecode=ADS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V102&stationTelecode=ADS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V102&stationTelecode=JVS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V102&stationTelecode=JYS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V102&stationTelecode=WAS&date=20261225&kind=departure": "",
+    "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V230&stationTelecode=YGS&date=20261225&kind=departure": ""
+  }
+}

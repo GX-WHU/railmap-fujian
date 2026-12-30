@@ -1,0 +1,1086 @@
+[
+  {
+    "codes": [
+      "K242",
+      "K243"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_410000K24201",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "西安",
+        "arrive": null,
+        "depart": "2026-11-21T23:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "桐柏",
+        "arrive": "2026-11-22T07:41+08:00",
+        "depart": "2026-11-22T07:46+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "信阳",
+        "arrive": "2026-11-22T08:58+08:00",
+        "depart": "2026-11-22T09:18+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "罗山",
+        "arrive": "2026-11-22T09:51+08:00",
+        "depart": "2026-11-22T09:54+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "息县",
+        "arrive": "2026-11-22T10:15+08:00",
+        "depart": "2026-11-22T10:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潢川",
+        "arrive": "2026-11-22T10:50+08:00",
+        "depart": "2026-11-22T11:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "光山",
+        "arrive": "2026-11-22T11:25+08:00",
+        "depart": "2026-11-22T11:30+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "新县",
+        "arrive": "2026-11-22T11:58+08:00",
+        "depart": "2026-11-22T12:06+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "麻城",
+        "arrive": "2026-11-22T13:15+08:00",
+        "depart": "2026-11-22T13:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄州",
+        "arrive": "2026-11-22T14:54+08:00",
+        "depart": "2026-11-22T15:04+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "蕲春",
+        "arrive": "2026-11-22T15:49+08:00",
+        "depart": "2026-11-22T15:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武穴",
+        "arrive": "2026-11-22T16:25+08:00",
+        "depart": "2026-11-22T16:29+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "九江",
+        "arrive": "2026-11-22T18:05+08:00",
+        "depart": "2026-11-22T18:12+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "南昌",
+        "arrive": "2026-11-22T19:31+08:00",
+        "depart": "2026-11-22T19:52+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "吉安",
+        "arrive": "2026-11-22T22:22+08:00",
+        "depart": "2026-11-22T22:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "龙岩",
+        "arrive": "2026-11-23T05:28+08:00",
+        "depart": "2026-11-23T05:34+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "厦门北",
+        "arrive": "2026-11-23T07:36+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "D60"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_5800000D6008",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "福州",
+        "arrive": null,
+        "depart": "2026-11-21T19:43+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "尤溪",
+        "arrive": "2026-11-21T20:52+08:00",
+        "depart": "2026-11-21T20:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "三明北",
+        "arrive": "2026-11-21T21:15+08:00",
+        "depart": "2026-11-21T21:22+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "将乐",
+        "arrive": "2026-11-21T21:46+08:00",
+        "depart": "2026-11-21T21:49+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "南昌",
+        "arrive": "2026-11-22T00:14+08:00",
+        "depart": "2026-11-22T00:22+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "阜阳",
+        "arrive": "2026-11-22T05:16+08:00",
+        "depart": "2026-11-22T05:22+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "菏泽",
+        "arrive": "2026-11-22T07:35+08:00",
+        "depart": "2026-11-22T07:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "聊城",
+        "arrive": "2026-11-22T08:44+08:00",
+        "depart": "2026-11-22T08:46+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "衡水",
+        "arrive": "2026-11-22T10:11+08:00",
+        "depart": "2026-11-22T10:13+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "肃宁",
+        "arrive": "2026-11-22T10:51+08:00",
+        "depart": "2026-11-22T10:54+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "北京丰台",
+        "arrive": "2026-11-22T12:30+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "K772",
+      "K773"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "local"
+    },
+    "id": "2026-11-21_580000K77203",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "福州",
+        "arrive": null,
+        "depart": "2026-11-21T14:09+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "三明北",
+        "arrive": "2026-11-21T17:18+08:00",
+        "depart": "2026-11-21T17:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "九江",
+        "arrive": "2026-11-22T00:22+08:00",
+        "depart": "2026-11-22T00:30+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "麻城",
+        "arrive": "2026-11-22T03:54+08:00",
+        "depart": "2026-11-22T04:02+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潢川",
+        "arrive": "2026-11-22T05:22+08:00",
+        "depart": "2026-11-22T05:27+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "息县",
+        "arrive": "2026-11-22T05:55+08:00",
+        "depart": "2026-11-22T05:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "罗山",
+        "arrive": "2026-11-22T06:19+08:00",
+        "depart": "2026-11-22T06:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "信阳",
+        "arrive": "2026-11-22T06:57+08:00",
+        "depart": "2026-11-22T07:22+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "桐柏",
+        "arrive": "2026-11-22T08:25+08:00",
+        "depart": "2026-11-22T08:30+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "唐河",
+        "arrive": "2026-11-22T09:15+08:00",
+        "depart": "2026-11-22T09:20+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "镇平",
+        "arrive": "2026-11-22T10:35+08:00",
+        "depart": "2026-11-22T10:40+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "西峡",
+        "arrive": "2026-11-22T11:32+08:00",
+        "depart": "2026-11-22T11:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "商洛北",
+        "arrive": "2026-11-22T13:39+08:00",
+        "depart": "2026-11-22T13:42+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "临潼",
+        "arrive": "2026-11-22T15:17+08:00",
+        "depart": "2026-11-22T15:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "西安",
+        "arrive": "2026-11-22T15:49+08:00",
+        "depart": "2026-11-22T16:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "洛川北",
+        "arrive": "2026-11-22T18:44+08:00",
+        "depart": "2026-11-22T18:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "延安",
+        "arrive": "2026-11-22T19:43+08:00",
+        "depart": "2026-11-22T19:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "子长",
+        "arrive": "2026-11-22T20:50+08:00",
+        "depart": "2026-11-22T20:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "绥德",
+        "arrive": "2026-11-22T21:52+08:00",
+        "depart": "2026-11-22T21:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "榆林",
+        "arrive": "2026-11-22T22:58+08:00",
+        "depart": "2026-11-22T23:09+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "东胜西",
+        "arrive": "2026-11-23T02:49+08:00",
+        "depart": "2026-11-23T03:11+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "包头",
+        "arrive": "2026-11-23T04:37+08:00",
+        "depart": "2026-11-23T04:44+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "呼和浩特",
+        "arrive": "2026-11-23T06:31+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "K230",
+      "K231"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_5n0000K2300Z",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "厦门北",
+        "arrive": null,
+        "depart": "2026-11-21T17:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "龙岩",
+        "arrive": "2026-11-21T19:23+08:00",
+        "depart": "2026-11-21T19:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "永定",
+        "arrive": "2026-11-21T21:02+08:00",
+        "depart": "2026-11-21T21:06+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "惠州",
+        "arrive": "2026-11-22T02:43+08:00",
+        "depart": "2026-11-22T02:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "东莞东",
+        "arrive": "2026-11-22T03:33+08:00",
+        "depart": "2026-11-22T03:39+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州白云",
+        "arrive": "2026-11-22T05:27+08:00",
+        "depart": "2026-11-22T05:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "肇庆",
+        "arrive": "2026-11-22T07:26+08:00",
+        "depart": "2026-11-22T07:32+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "茂名",
+        "arrive": "2026-11-22T11:32+08:00",
+        "depart": "2026-11-22T11:42+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "茂名西",
+        "arrive": "2026-11-22T11:55+08:00",
+        "depart": "2026-11-22T12:30+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "化州",
+        "arrive": "2026-11-22T13:03+08:00",
+        "depart": "2026-11-22T13:09+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "河唇",
+        "arrive": "2026-11-22T13:44+08:00",
+        "depart": "2026-11-22T13:48+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "陆川",
+        "arrive": "2026-11-22T14:41+08:00",
+        "depart": "2026-11-22T14:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "玉林",
+        "arrive": "2026-11-22T15:18+08:00",
+        "depart": "2026-11-22T15:28+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贵港",
+        "arrive": "2026-11-22T16:29+08:00",
+        "depart": "2026-11-22T16:33+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "南宁",
+        "arrive": "2026-11-22T19:15+08:00",
+        "depart": "2026-11-22T19:56+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "百色",
+        "arrive": "2026-11-22T22:12+08:00",
+        "depart": "2026-11-22T22:20+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "田林",
+        "arrive": "2026-11-22T23:24+08:00",
+        "depart": "2026-11-22T23:29+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "册亨",
+        "arrive": "2026-11-23T01:31+08:00",
+        "depart": "2026-11-23T01:36+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "兴义",
+        "arrive": "2026-11-23T03:08+08:00",
+        "depart": "2026-11-23T03:14+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "威舍",
+        "arrive": "2026-11-23T04:07+08:00",
+        "depart": "2026-11-23T04:16+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "红果",
+        "arrive": "2026-11-23T05:48+08:00",
+        "depart": "2026-11-23T05:52+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "富源",
+        "arrive": "2026-11-23T06:23+08:00",
+        "depart": "2026-11-23T06:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "曲靖",
+        "arrive": "2026-11-23T07:40+08:00",
+        "depart": "2026-11-23T07:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "昆明",
+        "arrive": "2026-11-23T09:38+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "K244",
+      "K241"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_5n0000K2440U",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "厦门北",
+        "arrive": null,
+        "depart": "2026-11-21T19:36+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "漳州",
+        "arrive": "2026-11-21T20:08+08:00",
+        "depart": "2026-11-21T20:12+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "龙岩",
+        "arrive": "2026-11-21T21:23+08:00",
+        "depart": "2026-11-21T21:28+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "冠豸山南",
+        "arrive": "2026-11-21T22:09+08:00",
+        "depart": "2026-11-21T22:14+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "南昌",
+        "arrive": "2026-11-22T05:22+08:00",
+        "depart": "2026-11-22T05:29+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "九江",
+        "arrive": "2026-11-22T06:48+08:00",
+        "depart": "2026-11-22T06:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "蕲春",
+        "arrive": "2026-11-22T08:09+08:00",
+        "depart": "2026-11-22T08:12+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄州",
+        "arrive": "2026-11-22T08:50+08:00",
+        "depart": "2026-11-22T09:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "麻城",
+        "arrive": "2026-11-22T09:45+08:00",
+        "depart": "2026-11-22T09:54+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "新县",
+        "arrive": "2026-11-22T10:36+08:00",
+        "depart": "2026-11-22T10:39+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "光山",
+        "arrive": "2026-11-22T11:04+08:00",
+        "depart": "2026-11-22T11:07+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潢川",
+        "arrive": "2026-11-22T11:22+08:00",
+        "depart": "2026-11-22T11:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "息县",
+        "arrive": "2026-11-22T12:30+08:00",
+        "depart": "2026-11-22T12:36+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "罗山",
+        "arrive": "2026-11-22T12:56+08:00",
+        "depart": "2026-11-22T13:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "信阳",
+        "arrive": "2026-11-22T13:41+08:00",
+        "depart": "2026-11-22T14:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "桐柏",
+        "arrive": "2026-11-22T15:11+08:00",
+        "depart": "2026-11-22T15:15+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "西峡",
+        "arrive": "2026-11-22T17:55+08:00",
+        "depart": "2026-11-22T17:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "商南",
+        "arrive": "2026-11-22T18:56+08:00",
+        "depart": "2026-11-22T18:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "渭南西",
+        "arrive": "2026-11-22T21:17+08:00",
+        "depart": "2026-11-22T21:20+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "西安",
+        "arrive": "2026-11-22T22:17+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "D937",
+      "D936"
+    ],
+    "source": "panorama",
+    "comparisons": {},
+    "id": "2026-11-21_6c0000D9371N",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "广州南",
+        "arrive": null,
+        "depart": "2026-11-21T19:23+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "虎门",
+        "arrive": "2026-11-21T19:40+08:00",
+        "depart": "2026-11-21T19:42+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-11-21T20:01+08:00",
+        "depart": "2026-11-21T20:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "厦门北",
+        "arrive": "2026-11-21T23:24+08:00",
+        "depart": "2026-11-21T23:28+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-11-22T04:02+08:00",
+        "depart": "2026-11-22T04:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-11-22T05:59+08:00",
+        "depart": "2026-11-22T06:02+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海虹桥",
+        "arrive": "2026-11-22T06:52+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "D942",
+      "D943"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "local"
+    },
+    "id": "2026-11-21_6e0000D9420Z",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "珠海",
+        "arrive": null,
+        "depart": "2026-11-21T18:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "中山",
+        "arrive": "2026-11-21T18:31+08:00",
+        "depart": "2026-11-21T18:38+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州南",
+        "arrive": "2026-11-21T19:09+08:00",
+        "depart": "2026-11-21T19:33+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-11-21T20:05+08:00",
+        "depart": "2026-11-21T20:15+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潮汕",
+        "arrive": "2026-11-21T21:50+08:00",
+        "depart": "2026-11-21T21:56+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "厦门北",
+        "arrive": "2026-11-21T23:09+08:00",
+        "depart": "2026-11-21T23:13+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-11-22T03:52+08:00",
+        "depart": "2026-11-22T04:14+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-11-22T05:34+08:00",
+        "depart": "2026-11-22T05:52+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海虹桥",
+        "arrive": "2026-11-22T06:42+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "G900"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_6x0000G90009",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "香港西九龙",
+        "arrive": null,
+        "depart": "2026-11-21T20:00+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-11-21T20:18+08:00",
+        "depart": "2026-11-21T20:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潮汕",
+        "arrive": "2026-11-21T22:11+08:00",
+        "depart": "2026-11-21T22:16+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "厦门北",
+        "arrive": "2026-11-21T23:29+08:00",
+        "depart": "2026-11-21T23:34+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-11-22T04:07+08:00",
+        "depart": "2026-11-22T04:29+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-11-22T06:06+08:00",
+        "depart": "2026-11-22T06:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海虹桥",
+        "arrive": "2026-11-22T06:58+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "K403",
+      "K406"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_770000K4030D",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "重庆西",
+        "arrive": null,
+        "depart": "2026-11-21T22:58+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "铜仁",
+        "arrive": "2026-11-22T07:10+08:00",
+        "depart": "2026-11-22T07:16+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "怀化",
+        "arrive": "2026-11-22T08:36+08:00",
+        "depart": "2026-11-22T08:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "冷水江东",
+        "arrive": "2026-11-22T12:22+08:00",
+        "depart": "2026-11-22T12:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "娄底",
+        "arrive": "2026-11-22T13:26+08:00",
+        "depart": "2026-11-22T13:32+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "湘乡",
+        "arrive": "2026-11-22T14:12+08:00",
+        "depart": "2026-11-22T14:16+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "湘潭",
+        "arrive": "2026-11-22T14:48+08:00",
+        "depart": "2026-11-22T14:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "株洲",
+        "arrive": "2026-11-22T15:36+08:00",
+        "depart": "2026-11-22T15:45+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "醴陵",
+        "arrive": "2026-11-22T16:19+08:00",
+        "depart": "2026-11-22T16:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "萍乡",
+        "arrive": "2026-11-22T17:02+08:00",
+        "depart": "2026-11-22T17:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宜春",
+        "arrive": "2026-11-22T17:51+08:00",
+        "depart": "2026-11-22T17:58+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "新余",
+        "arrive": "2026-11-22T18:32+08:00",
+        "depart": "2026-11-22T18:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "樟树",
+        "arrive": "2026-11-22T19:22+08:00",
+        "depart": "2026-11-22T19:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "丰城",
+        "arrive": "2026-11-22T19:44+08:00",
+        "depart": "2026-11-22T19:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "吉安",
+        "arrive": "2026-11-22T22:40+08:00",
+        "depart": "2026-11-22T22:45+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "厦门北",
+        "arrive": "2026-11-23T06:25+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "K232",
+      "K229"
+    ],
+    "source": "panorama",
+    "comparisons": {
+      "gtfs": "full"
+    },
+    "id": "2026-11-21_800000K23201",
+    "service_date": "2026-11-21",
+    "stops": [
+      {
+        "station": "昆明",
+        "arrive": null,
+        "depart": "2026-11-21T17:00+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "曲靖",
+        "arrive": "2026-11-21T18:38+08:00",
+        "depart": "2026-11-21T18:43+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "富源",
+        "arrive": "2026-11-21T19:51+08:00",
+        "depart": "2026-11-21T19:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "红果",
+        "arrive": "2026-11-21T20:30+08:00",
+        "depart": "2026-11-21T20:36+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "威舍",
+        "arrive": "2026-11-21T22:10+08:00",
+        "depart": "2026-11-21T22:22+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "兴义",
+        "arrive": "2026-11-21T22:57+08:00",
+        "depart": "2026-11-21T23:03+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "册亨",
+        "arrive": "2026-11-22T00:05+08:00",
+        "depart": "2026-11-22T00:12+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "田林",
+        "arrive": "2026-11-22T02:27+08:00",
+        "depart": "2026-11-22T02:31+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "百色",
+        "arrive": "2026-11-22T04:14+08:00",
+        "depart": "2026-11-22T04:20+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "南宁",
+        "arrive": "2026-11-22T06:37+08:00",
+        "depart": "2026-11-22T07:00+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黎塘",
+        "arrive": "2026-11-22T08:29+08:00",
+        "depart": "2026-11-22T08:33+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贵港",
+        "arrive": "2026-11-22T09:15+08:00",
+        "depart": "2026-11-22T09:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "玉林",
+        "arrive": "2026-11-22T10:23+08:00",
+        "depart": "2026-11-22T10:30+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "河唇",
+        "arrive": "2026-11-22T11:48+08:00",
+        "depart": "2026-11-22T11:56+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "化州",
+        "arrive": "2026-11-22T12:33+08:00",
+        "depart": "2026-11-22T12:40+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "茂名西",
+        "arrive": "2026-11-22T13:02+08:00",
+        "depart": "2026-11-22T13:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "茂名",
+        "arrive": "2026-11-22T13:37+08:00",
+        "depart": "2026-11-22T13:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "肇庆",
+        "arrive": "2026-11-22T16:56+08:00",
+        "depart": "2026-11-22T17:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州",
+        "arrive": "2026-11-22T19:31+08:00",
+        "depart": "2026-11-22T20:12+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "东莞东",
+        "arrive": "2026-11-22T21:29+08:00",
+        "depart": "2026-11-22T21:35+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "惠州",
+        "arrive": "2026-11-22T22:18+08:00",
+        "depart": "2026-11-22T22:23+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "永定",
+        "arrive": "2026-11-23T04:53+08:00",
+        "depart": "2026-11-23T04:57+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "龙岩",
+        "arrive": "2026-11-23T06:08+08:00",
+        "depart": "2026-11-23T06:30+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "厦门北",
+        "arrive": "2026-11-23T08:52+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  }
+]

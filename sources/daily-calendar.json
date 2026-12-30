@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-27",
+  "source": "去哪儿火车票 · 车次运行日历",
+  "scope": "仅记录查询日历对 2026 年 12 月 27 日的标识。page 为检索时页面标题的日期。链接内容会滚动变化，第三方日历不代表国铁公告。早期页面与较新页面相反时并列留档。",
+  "records": {
+    "C5123": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-26",
+          "url": "https://train.qunar.com/train/timetable/C5123?date=2026-12-24",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-16",
+          "url": "https://train.qunar.com/train/timetable/C5123?date=2026-12-14",
+          "status": "运行"
+        }
+      ]
+    },
+    "C5124": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/C5124",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-18",
+          "url": "https://train.qunar.com/train/timetable/C5124?date=2026-12-16",
+          "status": "运行"
+        }
+      ]
+    },
+    "C5192": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-20",
+          "url": "https://train.qunar.com/train/timetable/C5192?date=2026-12-18",
+          "status": "停运"
+        }
+      ]
+    },
+    "C5194": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/C5194?date=2026-12-26",
+          "status": "停运"
+        }
+      ]
+    },
+    "C5196": {
+      "status": "无直接日历",
+      "versions": []
+    },
+    "C5198": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/C5198?date=2026-12-26",
+          "status": "停运"
+        }
+      ]
+    },
+    "C5226": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/C5226?date=2026-12-26",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-22",
+          "url": "https://train.qunar.com/train/timetable/C5226?date=2026-12-19",
+          "status": "运行"
+        }
+      ]
+    },
+    "C5228": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-25",
+          "url": "https://train.qunar.com/train/timetable/C5228?date=2026-12-22",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-22",
+          "url": "https://train.qunar.com/train/timetable/C5228?date=2026-12-19",
+          "status": "运行"
+        }
+      ]
+    },
+    "C5230": {
+      "status": "无直接日历",
+      "versions": []
+    },
+    "D6591": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-25",
+          "url": "https://train.qunar.com/train/timetable/D6591?date=2026-12-22",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-22",
+          "url": "https://train.qunar.com/train/timetable/D6591?date=2026-12-18",
+          "status": "运行"
+        }
+      ]
+    },
+    "D6593": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-25",
+          "url": "https://train.qunar.com/train/timetable/D6593?date=2026-12-23",
+          "status": "停运"
+        }
+      ]
+    },
+    "D9586": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-26",
+          "url": "https://train.qunar.com/train/timetable/D9587?date=2026-12-24",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-22",
+          "url": "https://train.qunar.com/train/timetable/D9586",
+          "status": "运行"
+        }
+      ]
+    },
+    "D9588": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9588?date=2026-12-26",
+          "status": "停运"
+        }
+      ]
+    },
+    "D9622": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9622?date=2026-12-26",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-20",
+          "url": "https://train.qunar.com/train/timetable/D9622?date=2026-12-18",
+          "status": "运行"
+        }
+      ]
+    },
+    "D9624": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9624?date=2026-12-26",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-20",
+          "url": "https://train.qunar.com/train/timetable/D9624?date=2026-12-18",
+          "status": "运行"
+        }
+      ]
+    },
+    "D9627": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-26",
+          "url": "https://train.qunar.com/train/timetable/D9627?date=2026-12-25",
+          "status": "停运"
+        }
+      ]
+    },
+    "D9628": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9628?date=2026-11-22",
+          "status": "停运"
+        }
+      ]
+    },
+    "D9873": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://huoche.qunar.com/train/timetable/D9873",
+          "status": "停运"
+        }
+      ]
+    },
+    "D9874": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9874?date=2026-09-29",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-23",
+          "url": "https://train.qunar.com/train/timetable/D9874?date=2026-12-21",
+          "status": "运行"
+        }
+      ]
+    },
+    "D9875": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9875",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-18",
+          "url": "https://train.qunar.com/train/timetable/D9875?date=2026-12-16",
+          "status": "运行"
+        }
+      ]
+    },
+    "D9876": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9876",
+          "status": "停运"
+        }
+      ]
+    },
+    "D9977": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/D9977",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-17",
+          "url": "https://train.qunar.com/train/timetable/D9977?date=2026-12-15",
+          "status": "运行"
+        }
+      ]
+    },
+    "D9978": {
+      "status": "无直接日历",
+      "versions": []
+    },
+    "G1628": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-27",
+          "url": "https://train.qunar.com/train/timetable/G1628?date=2026-12-26",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-22",
+          "url": "https://train.qunar.com/train/timetable/G1628?date=2026-12-19",
+          "status": "运行"
+        }
+      ]
+    },
+    "V478": {
+      "status": "停运",
+      "versions": [
+        {
+          "page": "2026-12-26",
+          "url": "https://train.qunar.com/train/timetable/V478",
+          "status": "停运"
+        },
+        {
+          "page": "2026-12-21",
+          "url": "https://train.qunar.com/train/timetable/V478?date=2026-12-19",
+          "status": "运行"
+        }
+      ]
+    }
+  }
+}

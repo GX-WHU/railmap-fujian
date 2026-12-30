@@ -1,0 +1,394 @@
+[
+  {
+    "codes": [
+      "D911",
+      "D914"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "gtfs": "full",
+      "panorama": "full"
+    },
+    "id": "2026-12-25_6l0000D9110B",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "惠州北",
+        "arrive": null,
+        "depart": "2026-12-25T19:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "东莞南",
+        "arrive": "2026-12-25T19:27+08:00",
+        "depart": "2026-12-25T19:33+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-25T19:55+08:00",
+        "depart": "2026-12-25T19:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潮汕",
+        "arrive": "2026-12-25T21:40+08:00",
+        "depart": "2026-12-25T21:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-26T05:29+08:00",
+        "depart": "2026-12-26T05:40+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海松江",
+        "arrive": "2026-12-26T06:19+08:00",
+        "depart": "2026-12-26T06:21+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海虹桥",
+        "arrive": "2026-12-26T06:35+08:00",
+        "depart": "2026-12-26T06:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海",
+        "arrive": "2026-12-26T07:04+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 3
+  },
+  {
+    "codes": [
+      "D913",
+      "D912"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "gtfs": "full",
+      "panorama": "full"
+    },
+    "id": "2026-12-25_550000D91321",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "上海",
+        "arrive": null,
+        "depart": "2026-12-25T19:39+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海虹桥",
+        "arrive": "2026-12-25T20:03+08:00",
+        "depart": "2026-12-25T20:09+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-25T21:04+08:00",
+        "depart": "2026-12-25T21:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-12-25T22:02+08:00",
+        "depart": "2026-12-25T22:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-26T06:37+08:00",
+        "depart": "2026-12-26T06:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "东莞南",
+        "arrive": "2026-12-26T06:59+08:00",
+        "depart": "2026-12-26T07:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "惠州北",
+        "arrive": "2026-12-26T07:19+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 3
+  },
+  {
+    "codes": [
+      "D931",
+      "D934"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "gtfs": "full",
+      "panorama": "full"
+    },
+    "id": "2026-12-25_5l0000D931M0",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "上海虹桥",
+        "arrive": null,
+        "depart": "2026-12-25T20:00+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-25T20:54+08:00",
+        "depart": "2026-12-25T20:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-12-25T21:51+08:00",
+        "depart": "2026-12-25T21:58+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-26T06:23+08:00",
+        "depart": "2026-12-26T06:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "虎门",
+        "arrive": "2026-12-26T06:44+08:00",
+        "depart": "2026-12-26T06:49+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州南",
+        "arrive": "2026-12-26T07:07+08:00",
+        "depart": "2026-12-26T07:12+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "佛山西",
+        "arrive": "2026-12-26T07:31+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 2
+  },
+  {
+    "codes": [
+      "D933",
+      "D932"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "gtfs": "full",
+      "panorama": "full"
+    },
+    "id": "2026-12-25_700000D9330C",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "佛山西",
+        "arrive": null,
+        "depart": "2026-12-25T18:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州南",
+        "arrive": "2026-12-25T19:14+08:00",
+        "depart": "2026-12-25T19:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "虎门",
+        "arrive": "2026-12-25T19:36+08:00",
+        "depart": "2026-12-25T19:38+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-25T19:57+08:00",
+        "depart": "2026-12-25T20:05+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "潮汕",
+        "arrive": "2026-12-25T21:55+08:00",
+        "depart": "2026-12-25T22:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-26T05:54+08:00",
+        "depart": "2026-12-26T05:57+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "上海虹桥",
+        "arrive": "2026-12-26T06:47+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 4
+  },
+  {
+    "codes": [
+      "D935",
+      "D938"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "panorama": "full"
+    },
+    "id": "2026-12-25_5l0000D935F8",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "上海虹桥",
+        "arrive": null,
+        "depart": "2026-12-25T20:05+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-25T20:59+08:00",
+        "depart": "2026-12-25T21:04+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-12-25T21:56+08:00",
+        "depart": "2026-12-25T22:03+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-26T06:30+08:00",
+        "depart": "2026-12-26T06:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州南",
+        "arrive": "2026-12-26T07:11+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 2
+  },
+  {
+    "codes": [
+      "D941",
+      "D944"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "gtfs": "full",
+      "panorama": "full"
+    },
+    "id": "2026-12-25_5l0000D94102",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "上海虹桥",
+        "arrive": null,
+        "depart": "2026-12-25T19:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-25T20:49+08:00",
+        "depart": "2026-12-25T20:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-12-25T21:45+08:00",
+        "depart": "2026-12-25T21:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "台州西",
+        "arrive": "2026-12-25T22:47+08:00",
+        "depart": "2026-12-25T22:49+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-26T06:15+08:00",
+        "depart": "2026-12-26T06:21+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "广州南",
+        "arrive": "2026-12-26T06:53+08:00",
+        "depart": "2026-12-26T07:17+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "中山",
+        "arrive": "2026-12-26T07:47+08:00",
+        "depart": "2026-12-26T07:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "珠海",
+        "arrive": "2026-12-26T08:15+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 3
+  },
+  {
+    "codes": [
+      "G899"
+    ],
+    "source": "compass",
+    "comparisons": {
+      "gtfs": "full",
+      "panorama": "full"
+    },
+    "id": "2026-12-25_5l0000G89900",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "上海虹桥",
+        "arrive": null,
+        "depart": "2026-12-25T20:15+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "杭州东",
+        "arrive": "2026-12-25T21:09+08:00",
+        "depart": "2026-12-25T21:15+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "宁波",
+        "arrive": "2026-12-25T22:07+08:00",
+        "depart": "2026-12-25T22:13+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "深圳北",
+        "arrive": "2026-12-26T06:42+08:00",
+        "depart": "2026-12-26T07:07+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "香港西九龙",
+        "arrive": "2026-12-26T07:25+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ],
+    "transit_index": 2
+  }
+]

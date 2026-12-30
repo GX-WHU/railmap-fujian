@@ -1,0 +1,85 @@
+{
+ "G59": {
+  "route": [
+   "北京南",
+   "13:30",
+   "厦门北",
+   "22:40"
+  ],
+  "model": "CR400AF-Z",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=G59&date=20270101"
+ },
+ "G899": {
+  "route": [
+   "南京南",
+   "18:58",
+   "香港西九龙",
+   "07:25"
+  ],
+  "model": "CR400AF-AE",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=G899&date=20270101"
+ },
+ "T1614": {
+  "route": [
+   "厦门北",
+   "07:00",
+   "石家庄",
+   "18:55"
+  ],
+  "model": "CR400AF",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T1614&date=20270101"
+ },
+ "T104": {
+  "route": [
+   "厦门北",
+   "09:25",
+   "北京西",
+   "20:54"
+  ],
+  "model": "CRH380CL",
+  "dates": [
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T104&date=20270101"
+ },
+ "K9994": {
+  "route": [
+   "厦门北",
+   "17:06",
+   "宁德",
+   "19:18"
+  ],
+  "model": "CRH1A (200)",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K9994&date=20270101"
+ },
+ "T1630": {
+  "route": [
+   "平潭",
+   "06:11",
+   "上海虹桥",
+   "13:03"
+  ],
+  "model": "CRH380A (统型)",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T1630&date=20270101"
+ }
+}

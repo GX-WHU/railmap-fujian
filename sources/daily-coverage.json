@@ -1,0 +1,32 @@
+{
+  "2026-11-22": {
+    "journeys": 618,
+    "through": 12,
+    "calls": 4106,
+    "sha256": "ad8fcb20477775b4873c18170d5900aa84b87c12a79ed2e1ec6bf64e5b83f0d2"
+  },
+  "2026-12-25": {
+    "journeys": 603,
+    "through": 2,
+    "calls": 4051,
+    "sha256": "565c6674b9cb6250b62cf927be05fc4e6552e946c609e9dfd8de8572d17895f7"
+  },
+  "2027-01-01": {
+    "journeys": 634,
+    "through": 6,
+    "calls": 4079,
+    "sha256": "71d5ecebf724ef159abd9cfde5019fd72e51ec8e0f0a19ec0b60876d6f10e63b"
+  },
+  "2027-01-01#baseline": {
+    "journeys": 623,
+    "through": 6,
+    "calls": 4027,
+    "sha256": "c56e7575b268bcd68bb5ba97d92573c4265093aebbfec1abbc51b6647bd90694"
+  },
+  "2026-12-27": {
+    "journeys": 575,
+    "through": 8,
+    "calls": 3869,
+    "sha256": "0be7df371988d4e8f46a9176cbfe8b998578af8952e6d1c16d5d5ad6ac923477"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐站核验 · 福建铁路</title>
+<link rel="icon" href="web/mark.svg">
+<link rel="stylesheet" href="web/yard-review.css">
+<script defer src="web/yard-layouts.js"></script>
+<script defer src="web/platform-ui.js"></script>
+<script defer src="web/yard-motion.js"></script>
+<script defer src="web/yard-review.js"></script>
+</head>
+<body>
+<header><img src="web/mark.svg" width="34" height="34" alt=""><h1>福建铁路 <span>/</span> 站场核验</h1><a href="docs/逐站站场核验.csv" download>导出核验表 ↓</a></header>
+<main>
+<aside>
+<div class="search">
+<input type="search" id="query" placeholder="搜索车站或城市" aria-label="搜索车站或城市">
+<select id="filter" aria-label="筛选核验程度"><option value="">全部状态</option></select>
+</div>
+<div class="caption" id="count"></div>
+<nav id="stations" aria-label="车站列表"></nav>
+</aside>
+<article>
+<div class="title"><h2 id="name"></h2><span id="city"></span><a id="go">站台回放 ↗</a></div>
+<div class="meta"><strong id="status"></strong><span id="numbers"></span></div>
+<div id="diagram"><canvas id="preview" aria-label="站场横截面"></canvas><p id="absent">暂无可靠的站台与股道对应图</p></div>
+<div class="legend"><span>数字为站台面号</span><span><i></i> 金边为临轨侧</span><span>正 = 独立正线</span><span>无台 = 其他不临台股道</span><span>？ = 面号待核</span></div>
+<p id="order"></p>
+<h3>核验说明</h3><p id="note"></p>
+<dl>
+<div><dt>原站场摘录</dt><dd id="old"></dd></div>
+<div><dt>地图横截面</dt><dd id="cross"></dd></div>
+<div><dt>三版有参考记录的站台面</dt><dd id="faces"></dd></div>
+</dl>
+<p class="caption">原资料可能含规划场区。地图统计只计截面上的站台轮廓和轨道，存在漏绘和邻线。时刻记录只覆盖有参考号的车次。图示省略道岔、咽喉和实际间距。</p>
+<div id="refs"></div>
+<footer>轨道 © <a href="https://www.openstreetmap.org/copyright/zh-CN" target="_blank" rel="noreferrer">OpenStreetMap contributors</a> · 2026-12-25 UTC · ODbL 1.0</footer>
+</article>
+</main>
+</body>
+</html>

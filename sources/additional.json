@@ -1,0 +1,458 @@
+{
+  "华安（旧址）": {
+    "kind": "historical",
+    "lon": 117.5339649,
+    "lat": 25.0019621,
+    "source": "https://www.openstreetmap.org/node/1236953121",
+    "status": "旧址",
+    "osm": 1236953121
+  },
+  "大竹": {
+    "kind": "historical",
+    "lon": 117.5998463,
+    "lat": 27.1719784,
+    "source": "https://www.openstreetmap.org/node/4498366111",
+    "status": "旧址",
+    "osm": 4498366111
+  },
+  "五里亭": {
+    "kind": "historical",
+    "lon": 117.7945438,
+    "lat": 26.8290996,
+    "source": "https://www.openstreetmap.org/node/4498377436",
+    "status": "旧址",
+    "osm": 4498377436
+  },
+  "振科": {
+    "kind": "historical",
+    "lon": 118.1361969,
+    "lat": 26.8901278,
+    "source": "https://www.openstreetmap.org/node/4498442592",
+    "status": "停用标记",
+    "osm": 4498442592
+  },
+  "梅照": {
+    "kind": "historical",
+    "lon": 118.0050624,
+    "lat": 26.7372747,
+    "source": "https://www.openstreetmap.org/node/4498456479",
+    "status": "旧址",
+    "osm": 4498456479
+  },
+  "王富": {
+    "kind": "historical",
+    "lon": 117.9848841,
+    "lat": 26.6632656,
+    "source": "https://www.openstreetmap.org/node/4498457994",
+    "status": "旧址",
+    "osm": 4498457994
+  },
+  "东溪": {
+    "kind": "historical",
+    "lon": 118.1732201,
+    "lat": 26.6590126,
+    "source": "https://www.openstreetmap.org/node/4498486049",
+    "status": "旧址",
+    "osm": 4498486049
+  },
+  "金山桥": {
+    "kind": "historical",
+    "lon": 117.5116163,
+    "lat": 24.9221597,
+    "source": "https://www.openstreetmap.org/node/7236126633",
+    "status": "旧址",
+    "osm": 7236126633
+  },
+  "罗溪": {
+    "kind": "historical",
+    "lon": 117.5212347,
+    "lat": 24.9549009,
+    "source": "https://www.openstreetmap.org/node/7236126634",
+    "status": "旧址",
+    "osm": 7236126634
+  },
+  "尤溪口": {
+    "kind": "historical",
+    "lon": 118.4501025,
+    "lat": 26.409732,
+    "source": "https://www.openstreetmap.org/node/7252546301",
+    "status": "旧址",
+    "osm": 7252546301
+  },
+  "金沙村": {
+    "kind": "historical",
+    "lon": 118.3316588,
+    "lat": 26.5525577,
+    "source": "https://www.openstreetmap.org/node/7252546304",
+    "status": "旧址",
+    "osm": 7252546304
+  },
+  "大横": {
+    "kind": "historical",
+    "lon": 118.2664168,
+    "lat": 26.7815334,
+    "source": "https://www.openstreetmap.org/node/7252546308",
+    "status": "旧址",
+    "osm": 7252546308
+  },
+  "小桥镇": {
+    "kind": "historical",
+    "lon": 118.3138061,
+    "lat": 26.9408035,
+    "source": "https://www.openstreetmap.org/node/7252546310",
+    "status": "旧址",
+    "osm": 7252546310
+  },
+  "兴田": {
+    "kind": "historical",
+    "lon": 118.0559546,
+    "lat": 27.5105124,
+    "source": "https://www.openstreetmap.org/node/7252546315",
+    "status": "旧址",
+    "osm": 7252546315
+  },
+  "武夷山南": {
+    "kind": "historical",
+    "lon": 117.9963559,
+    "lat": 27.6515251,
+    "source": "https://www.openstreetmap.org/node/7252546317",
+    "status": "旧址",
+    "osm": 7252546317
+  },
+  "莪洋": {
+    "kind": "historical",
+    "lon": 118.6669991,
+    "lat": 26.423952,
+    "source": "https://www.openstreetmap.org/node/8745982521",
+    "status": "旧址",
+    "osm": 8745982521
+  },
+  "双坑": {
+    "kind": "historical",
+    "lon": 118.5603704,
+    "lat": 26.4193711,
+    "source": "https://www.openstreetmap.org/node/8745982676",
+    "status": "旧址",
+    "osm": 8745982676
+  },
+  "峰海": {
+    "kind": "historical",
+    "lon": 117.2149907,
+    "lat": 26.0266775,
+    "source": "https://www.openstreetmap.org/node/8757937730",
+    "status": "旧址",
+    "osm": 8757937730
+  },
+  "泉州西": {
+    "kind": "historical",
+    "lon": 118.5528267,
+    "lat": 24.9582025,
+    "source": "https://www.openstreetmap.org/node/8830560780",
+    "status": "旧址",
+    "osm": 8830560780
+  },
+  "南安": {
+    "kind": "historical",
+    "lon": 118.3926445,
+    "lat": 24.9910334,
+    "source": "https://www.openstreetmap.org/node/8830560820",
+    "status": "旧址",
+    "osm": 8830560820
+  },
+  "沙建": {
+    "kind": "historical",
+    "lon": 117.6099834,
+    "lat": 24.7538431,
+    "source": "https://www.openstreetmap.org/node/8831423833",
+    "status": "旧址",
+    "osm": 8831423833
+  },
+  "剑斗（旧址）": {
+    "kind": "historical",
+    "lon": 117.9158121,
+    "lat": 25.3235269,
+    "source": "https://www.openstreetmap.org/node/8834305077",
+    "status": "旧址",
+    "osm": 8834305077
+  },
+  "长基（旧址）": {
+    "kind": "historical",
+    "lon": 117.9742421,
+    "lat": 25.3096941,
+    "source": "https://www.openstreetmap.org/node/8834346563",
+    "status": "停用标记",
+    "osm": 8834346563
+  },
+  "仑苍": {
+    "kind": "historical",
+    "lon": 118.2868706,
+    "lat": 25.0280807,
+    "source": "https://www.openstreetmap.org/node/8834895903",
+    "status": "旧址",
+    "osm": 8834895903
+  },
+  "石砻": {
+    "kind": "historical",
+    "lon": 118.4866732,
+    "lat": 24.9853532,
+    "source": "https://www.openstreetmap.org/node/8834987365",
+    "status": "旧址",
+    "osm": 8834987365
+  },
+  "泉州东（旧址）": {
+    "kind": "historical",
+    "lon": 118.6348343,
+    "lat": 24.9237894,
+    "source": "https://www.openstreetmap.org/node/9207275771",
+    "status": "旧址",
+    "osm": 9207275771
+  },
+  "小集": {
+    "kind": "historical",
+    "lon": 117.5271439,
+    "lat": 25.1746888,
+    "source": "https://www.openstreetmap.org/node/11848987875",
+    "status": "旧址",
+    "osm": 11848987875
+  },
+  "鹅山": {
+    "kind": "historical",
+    "lon": 117.5777269,
+    "lat": 24.8543317,
+    "source": "https://www.openstreetmap.org/node/11848987878",
+    "status": "旧址",
+    "osm": 11848987878
+  },
+  "集美": {
+    "kind": "historical",
+    "lon": 118.0862091,
+    "lat": 24.5676217,
+    "source": "https://www.openstreetmap.org/node/13906767643",
+    "status": "旧址",
+    "osm": 13906767643
+  },
+  "福州火车站": {
+    "kind": "metro",
+    "lon": 119.3128293,
+    "lat": 26.1124078,
+    "source": "https://www.openstreetmap.org/node/9521844139",
+    "status": "运营",
+    "osm": 9521844139
+  },
+  "东门": {
+    "kind": "metro",
+    "lon": 119.3118473,
+    "lat": 26.0899167,
+    "source": "https://www.openstreetmap.org/node/9521852841",
+    "status": "运营",
+    "osm": 9521852841
+  },
+  "闽都": {
+    "kind": "metro",
+    "lon": 119.3145328,
+    "lat": 26.0783475,
+    "source": "https://www.openstreetmap.org/node/9521852842",
+    "status": "运营",
+    "osm": 9521852842
+  },
+  "南公园": {
+    "kind": "metro",
+    "lon": 119.3150143,
+    "lat": 26.06701,
+    "source": "https://www.openstreetmap.org/node/9521852843",
+    "status": "运营",
+    "osm": 9521852843
+  },
+  "三叉街（滨海快线）": {
+    "kind": "metro",
+    "lon": 119.3177853,
+    "lat": 26.0386034,
+    "source": "https://www.openstreetmap.org/node/9521852844",
+    "status": "运营",
+    "osm": 9521852844
+  },
+  "盖山": {
+    "kind": "metro",
+    "lon": 119.3241688,
+    "lat": 26.0120031,
+    "source": "https://www.openstreetmap.org/node/9521852845",
+    "status": "预留",
+    "osm": 9521852845
+  },
+  "帝封江": {
+    "kind": "metro",
+    "lon": 119.33085,
+    "lat": 25.9919273,
+    "source": "https://www.openstreetmap.org/node/13178986363",
+    "status": "运营",
+    "osm": 13178986363
+  },
+  "祥谦": {
+    "kind": "metro",
+    "lon": 119.3816102,
+    "lat": 25.9333336,
+    "source": "https://www.openstreetmap.org/node/9521852850",
+    "status": "运营",
+    "osm": 9521852850
+  },
+  "首占": {
+    "kind": "metro",
+    "lon": 119.4806387,
+    "lat": 25.9268629,
+    "source": "https://www.openstreetmap.org/node/9521852851",
+    "status": "运营",
+    "osm": 9521852851
+  },
+  "莲花山": {
+    "kind": "metro",
+    "lon": 119.5525416,
+    "lat": 25.9173858,
+    "source": "https://www.openstreetmap.org/node/9521852852",
+    "status": "预留",
+    "osm": 9521852852
+  },
+  "滨海西": {
+    "kind": "metro",
+    "lon": 119.564812,
+    "lat": 25.9107251,
+    "source": "https://www.openstreetmap.org/node/9521852853",
+    "status": "开放待核",
+    "osm": 9521852853
+  },
+  "大数据": {
+    "kind": "metro",
+    "lon": 119.5933296,
+    "lat": 25.8947864,
+    "source": "https://www.openstreetmap.org/node/9521852854",
+    "status": "运营",
+    "osm": 9521852854
+  },
+  "滨海中央商务区": {
+    "kind": "metro",
+    "lon": 119.6055412,
+    "lat": 25.8869755,
+    "source": "https://www.openstreetmap.org/node/11009508874",
+    "status": "运营",
+    "osm": 11009508874
+  },
+  "机场": {
+    "kind": "metro",
+    "lon": 119.6702443,
+    "lat": 25.9311243,
+    "source": "https://www.openstreetmap.org/node/9521852855",
+    "status": "运营",
+    "osm": 9521852855
+  },
+  "文岭": {
+    "kind": "metro",
+    "lon": 119.6906685,
+    "lat": 25.9771254,
+    "source": "https://www.openstreetmap.org/node/9521852856",
+    "status": "运营",
+    "osm": 9521852856
+  },
+  "龙岩动车存车场": {
+    "kind": "station",
+    "lon": 117.0090387,
+    "lat": 25.0993661,
+    "source": "https://www.openstreetmap.org/way/775723313",
+    "status": "存车场",
+    "osm": 775723313
+  },
+  "福州客技站": {
+    "kind": "station",
+    "lon": 119.2974661,
+    "lat": 26.1236682,
+    "source": "https://www.openstreetmap.org/way/856226725",
+    "status": "客技站",
+    "osm": 856226725
+  },
+  "福州北动车所": {
+    "kind": "station",
+    "lon": 119.2974967,
+    "lat": 26.1232038,
+    "source": "https://www.openstreetmap.org/way/856226726",
+    "status": "动车所",
+    "osm": 856226726
+  },
+  "福州南第二动车运用所": {
+    "kind": "station",
+    "lon": 119.3920518,
+    "lat": 25.9138077,
+    "source": "https://www.openstreetmap.org/way/916908392",
+    "status": "动车所",
+    "osm": 916908392
+  },
+  "厦门客车整备所": {
+    "kind": "station",
+    "lon": 118.1029773,
+    "lat": 24.6617163,
+    "source": "https://www.openstreetmap.org/way/1221384731",
+    "status": "客整所",
+    "osm": 1221384731
+  },
+  "厦门北动车运用所": {
+    "kind": "station",
+    "lon": 118.0989109,
+    "lat": 24.6601632,
+    "source": "https://www.openstreetmap.org/way/1221384732",
+    "status": "动车所",
+    "osm": 1221384732
+  },
+  "漳州北": {
+    "kind": "station",
+    "lon": 117.6593536,
+    "lat": 24.5294753,
+    "source": "https://www.openstreetmap.org/node/2386368110",
+    "status": "铁路站点",
+    "osm": 2386368110
+  },
+  "诏安南": {
+    "kind": "station",
+    "lon": 117.1767155,
+    "lat": 23.6989888,
+    "source": "https://www.openstreetmap.org/node/12925892984",
+    "status": "在建线站点",
+    "osm": 12925892984
+  },
+  "东山县": {
+    "kind": "station",
+    "lon": 117.3538099,
+    "lat": 23.7434353,
+    "source": "https://www.openstreetmap.org/node/12925939824",
+    "status": "在建线站点",
+    "osm": 12925939824
+  },
+  "福安南": {
+    "kind": "station",
+    "lon": 119.6325219,
+    "lat": 27.0288509,
+    "source": "https://www.openstreetmap.org/node/12926120974",
+    "status": "在建线站点",
+    "osm": 12926120974
+  },
+  "柘荣": {
+    "kind": "station",
+    "lon": 120.0014697,
+    "lat": 27.1925726,
+    "source": "https://www.openstreetmap.org/node/12926120977",
+    "status": "在建线站点",
+    "osm": 12926120977
+  },
+  "福鼎西": {
+    "kind": "station",
+    "lon": 120.1801174,
+    "lat": 27.2943274,
+    "source": "https://www.openstreetmap.org/node/12926120980",
+    "status": "在建线站点",
+    "osm": 12926120980
+  },
+  "丹阳（物流中心）": {
+    "kind": "station",
+    "lon": 119.4734216,
+    "lat": 26.3028988,
+    "source": "https://www.openstreetmap.org/node/13937669053",
+    "status": "在建线站点",
+    "osm": 13937669053
+  }
+}

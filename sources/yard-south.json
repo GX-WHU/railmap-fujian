@@ -1,0 +1,514 @@
+{
+  "福州": {
+    "layout": "S1 M I2,3 I4,5 I6,7 I8,9 M I10,11 S12",
+    "p": 7,
+    "t": 14,
+    "note": "7台14线，1、12为侧台，五岛在中间。1/2、9/10面之间各一条不靠台正线。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E7%A6%8F%E5%B7%9E",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E7%A6%8F%E5%B7%9E",
+      "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E7%AB%99"
+    ]
+  },
+  "福州南": {
+    "layout": "S1 I2,3 I4,5 M M I6,7 I8,9 I10,11 S12 S13 I14,15 I16,17 I18,19 M M I20,21 I22,23 I24,25 S26",
+    "p": 15,
+    "t": 30,
+    "note": "杭深场1至12面，7台14线。甬广场13至26面，8台16线。5/6及19/20面间各一对正线。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E7%A6%8F%E5%B7%9E%E5%8D%97",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E7%A6%8F%E5%B7%9E%E5%8D%97",
+      "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B7%9E%E5%8D%97%E7%AB%99"
+    ]
+  },
+  "长乐东": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "福平线，两个侧台，两条独立正线居中。",
+    "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E4%B9%90%E4%B8%9C%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E9%95%BF%E4%B9%90%E4%B8%9C%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%95%BF%E4%B9%90%E4%B8%9C"
+    ]
+  },
+  "长乐": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "福平线 2 台 4 线，双正线居中。地图两条外侧到发线标注股道号 2、1，站台轮廓未标面号，未据此作面号与道号配对。已排除邻近首占站。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%95%BF%E4%B9%90",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%95%BF%E4%B9%90",
+      "https://www.openstreetmap.org/#map=17/25.92706/119.48066"
+    ]
+  },
+  "福清": {
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "基本台和中间台各一座。三条到发线，两条通过线。面号依次按站房侧起排。",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B8%85%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B8%85%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E7%A6%8F%E6%B8%85",
+      "https://www.openstreetmap.org/#map=17/25.67831/119.37944"
+    ]
+  },
+  "连江": {
+    "totalT": 6,
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "采用既有温福场2台5线，另有一条专用货线。按站房侧起排编号。未将扩建后的5台12线计入。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%BF%9E%E6%B1%9F%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E8%BF%9E%E6%B1%9F%E7%AB%99",
+      "https://bkso.baidu.com/item/%E8%BF%9E%E6%B1%9F%E7%AB%99/0?fromModule=lemma_inlink",
+      "https://www.openstreetmap.org/#map=17/26.19774/119.5627"
+    ]
+  },
+  "罗源": {
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "既有温福场一侧一岛，地图标有 1、2/3 面，双正线居中。原表另计 4 台、4 条独立正线，超出本图范围。",
+    "url": "https://bkso.baidu.com/item/%E7%BD%97%E6%BA%90%E7%AB%99/1042664?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E7%BD%97%E6%BA%90%E7%AB%99/1042664?fromModule=lemma_inlink",
+      "https://www.openstreetmap.org/#map=17/26.45919/119.57211"
+    ]
+  },
+  "闽清北": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "合福高速线两个侧台，正线两条，到发线两条。",
+    "url": "https://zh.wikipedia.org/wiki/%E9%97%BD%E6%B8%85%E5%8C%97%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E9%97%BD%E6%B8%85%E5%8C%97%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%97%BD%E6%B8%85%E5%8C%97"
+    ]
+  },
+  "平潭": {
+    "layout": "S1 I2,3 M M",
+    "p": 2,
+    "t": 5,
+    "note": "1面为基本台，2/3为岛台。两条福平线在岛台外侧，按线路资料标正线。本站为客运终点。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%B9%B3%E6%BD%AD",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%B9%B3%E6%BD%AD",
+      "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%BD%AD%E7%AB%99",
+      "https://www.openstreetmap.org/#map=17/25.54967/119.77739"
+    ]
+  },
+  "永泰": {
+    "layout": "S1 M M I2,3 T",
+    "p": 2,
+    "t": 6,
+    "note": "昌福线正线居中，按近站房侧为1面排列。岛台外另有一股道。按中国动车组与轨道横截面取6线。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%B0%B8%E6%B3%B0",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%B0%B8%E6%B3%B0",
+      "https://www.openstreetmap.org/#map=17/25.85153/118.92906"
+    ]
+  },
+  "福清西": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "甬广高速线两个侧台，两条独立正线居中。",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B8%85%E8%A5%BF%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B8%85%E8%A5%BF%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E7%A6%8F%E6%B8%85%E8%A5%BF"
+    ]
+  },
+  "厦门北": {
+    "layout": "S1 I2,3 I4,5 M M I6,7 I8,9 S10 I11,12 I13,14 I15,16 M M I17,18 I19,20 I21,22 S23",
+    "p": 13,
+    "t": 27,
+    "note": "杭深场1至10面，6台12线。甬广场11至23面，7台15线。5/6、16/17面间各有两条正线。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%8E%A6%E9%97%A8%E5%8C%97",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%8E%A6%E9%97%A8%E5%8C%97",
+      "https://news.xmnn.cn/xmxw/202308/t20230829_98899.html",
+      "https://m.fx361.com/news/2019/1025/14860494.html"
+    ]
+  },
+  "厦门": {
+    "layout": "S1 I2,3 I4,5 T I6,7 S8",
+    "p": 5,
+    "t": 9,
+    "note": "站场配线图中1、8为侧台，岛台三座，5/6面之间一条不靠台轨道，未确认用途。",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8E%A6%E9%97%A8%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E5%8E%A6%E9%97%A8%E7%AB%99",
+      "https://www.openstreetmap.org/#map=17/24.47033/118.1111"
+    ]
+  },
+  "云霄": {
+    "totalT": 6,
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "一侧一岛，客运区取5线。部分资料含第六线，该线的位置和用途未确认。编号按基本台为1面推定。",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E9%9C%84%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E4%BA%91%E9%9C%84%E7%AB%99",
+      "https://m.zz.mnw.cn/news/708721.html",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E4%BA%91%E9%9C%84"
+    ]
+  },
+  "诏安": {
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "客运区一侧一岛，地图明确 1 面与 2/3 面。两条杭深正线居中，岛台外另见两条无台股道，未计入这 5 条客运区轨道。",
+    "url": "https://bkso.baidu.com/item/%E8%AF%8F%E5%AE%89%E7%AB%99/9618484?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E8%AF%8F%E5%AE%89%E7%AB%99/9618484?fromModule=lemma_inlink",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E8%AF%8F%E5%AE%89",
+      "https://www.openstreetmap.org/#map=17/23.7746/117.0927"
+    ]
+  },
+  "漳州": {
+    "layout": "S1 I2,3 M M M M I4,5 I6,7 T",
+    "p": 4,
+    "t": 12,
+    "note": "仅计中国动车组图示杭深场。3/4面之间有四条独立正线，7面外一线。未将扩建部分计入。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%BC%B3%E5%B7%9E",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%BC%B3%E5%B7%9E",
+      "https://www.openstreetmap.org/#map=17/24.45963/117.7114"
+    ]
+  },
+  "角美": {
+    "layout": "S1 M M M M S2",
+    "p": 2,
+    "t": 6,
+    "note": "两个单面站台之间有四条独立正线。由1往2面依次为鹰厦上行、杭深下行、杭深上行、鹰厦下行。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A7%92%E7%BE%8E%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E8%A7%92%E7%BE%8E%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E8%A7%92%E7%BE%8E"
+    ]
+  },
+  "龙山镇": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "2个站台、2条邻台轨道，龙漳线正线居中。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%BE%99%E5%B1%B1%E9%95%87",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%BE%99%E5%B1%B1%E9%95%87",
+      "https://www.openstreetmap.org/#map=17/24.69469/117.35771"
+    ]
+  },
+  "南靖": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "2个站台、2条邻台轨道，龙漳线正线居中。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%8D%97%E9%9D%96",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%8D%97%E9%9D%96",
+      "https://www.openstreetmap.org/#map=17/24.58168/117.44388"
+    ]
+  },
+  "漳浦": {
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "既有厦深场基本台、中间台各一座，三条到发线。面号按基本台为1推定，未加入漳汕高铁新场。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BC%B3%E6%B5%A6%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%BC%B3%E6%B5%A6%E7%AB%99",
+      "https://m.zz.mnw.cn/news/708721.html",
+      "https://www.openstreetmap.org/#map=17/24.0991/117.55822"
+    ]
+  },
+  "莆田": {
+    "layout": "S1 T I2,3 M M I4,5 T T I6,7 M M I8,9 S10",
+    "p": 6,
+    "t": 17,
+    "note": "自东南向西北，杭深场（含永莆接入）3 台 10 线，使用 1–5 面。甬广场（福厦高铁）3 台 7 线，使用 6–10 面。两对独立正线在 3、4 面和 7、8 面之间。5、6 面分属两座岛台。地图截面另见 3 条尽头式存车线，与 17 条场内股道分列。站内方向和经过时刻均为推算。",
+    "ends": ["福州 · 永泰","泉州 · 厦门"],
+    "storage": {"after":10,"ways":[1353274984,1353274983,1353274986],"buffer":"left"},
+    "passengerLines": ["杭深线","永莆线","甬广高速线"],
+    "freightLines": ["东吴支线"],
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E8%8E%86%E7%94%B0",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E8%8E%86%E7%94%B0",
+      "https://fjnews.fjsen.com/wap/2022-11/22/content_31184995.htm",
+      "https://pt.fjsen.com/xw/2013-06/06/content_11591115.htm",
+      "https://pt.fjsen.com/xw/2013-10/28/content_12851138_all.htm",
+      "https://www.openstreetmap.org/#map=17/25.35387/119.05706"
+    ]
+  },
+  "涵江": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "两个侧台，中间为杭深铁路双线。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B6%B5%E6%B1%9F%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%B6%B5%E6%B1%9F%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%B6%B5%E6%B1%9F"
+    ]
+  },
+  "仙游": {
+    "totalT": 6,
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "全站2台6线，含三条邻台股道。按停靠方向推定1面为侧台、2/3共用岛台。仅画两台和杭深双线，第六线位置待核。",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E6%B8%B8%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E4%BB%99%E6%B8%B8%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E4%BB%99%E6%B8%B8",
+      "https://k.sina.com.cn/article_3994494943_ee1727df00100qmux.html"
+    ]
+  },
+  "晋江": {
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "1面基本台，2/3面岛台，两条杭深线通过线位于其间。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%99%8B%E6%B1%9F%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%99%8B%E6%B1%9F%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%99%8B%E6%B1%9F"
+    ]
+  },
+  "泉州": {
+    "layout": "S1 I2,3 M M T I4,5 I6,7 I8,9",
+    "p": 5,
+    "t": 12,
+    "note": "兴泉铁路接入后按5台12线。3/4面间为杭深双线和一条不靠台侧线。站场表只计11线，另有轨道地图所示侧线。8/9面共用兴泉线岛台。",
+    "url": "https://bkso.baidu.com/item/%E6%B3%89%E5%B7%9E%E7%AB%99/1622801?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E6%B3%89%E5%B7%9E%E7%AB%99/1622801?fromModule=lemma_inlink",
+      "https://www.openstreetmap.org/way/328910087",
+      "https://zh.wikipedia.org/wiki/%E6%B3%89%E5%B7%9E%E7%AB%99"
+    ]
+  },
+  "惠安": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "两座侧台，正线在1、2面之间。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%83%A0%E5%AE%89%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%83%A0%E5%AE%89%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%83%A0%E5%AE%89"
+    ]
+  },
+  "泉港": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "两座侧台，甬广高速线双线居中。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B3%89%E6%B8%AF%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%B3%89%E6%B8%AF%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%B3%89%E6%B8%AF"
+    ]
+  },
+  "泉州东": {
+    "layout": "S1 M M I2,3",
+    "p": 2,
+    "t": 5,
+    "note": "现泉州东站，1面为福州南方向侧式站台。2/3面为漳州方向岛台。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B3%89%E5%B7%9E%E4%B8%9C%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%B3%89%E5%B7%9E%E4%B8%9C%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%B3%89%E5%B7%9E%E4%B8%9C"
+    ]
+  },
+  "泉州南": {
+    "layout": "S1 I2,3 M M I4,5",
+    "p": 3,
+    "t": 7,
+    "note": "基本台一座，两个岛台。福州南方向占三面，漳州方向占两面。两正线位于3/4面之间。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B3%89%E5%B7%9E%E5%8D%97%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%B3%89%E5%B7%9E%E5%8D%97%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%B3%89%E5%B7%9E%E5%8D%97",
+      "https://www.openstreetmap.org/#map=17/24.74003/118.58019"
+    ]
+  },
+  "安溪东": {
+    "layout": "S? T M M S?",
+    "p": 2,
+    "t": 5,
+    "note": "验收资料列两台夹五线。地图中间的两条正线分别标为漳泉线、兴泉线。未找到能把时刻记录中 4 号面定位到其中一座站台的证据。",
+    "url": "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+    "urls": [
+      "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+      "https://news.ijjnews.com/system/2019/06/05/011052913.shtml",
+      "https://www.openstreetmap.org/#map=17/25.06422/118.25031"
+    ]
+  },
+  "德化": {
+    "layout": "S1 T T S2",
+    "p": 2,
+    "t": 4,
+    "note": "验收报告列两台夹四线，面号按客运记录推定。兴泉铁路为单线，不能确定两条中间股道中哪条为正线。",
+    "url": "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+    "urls": [
+      "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+      "https://bkso.baidu.com/item/%E5%BE%B7%E5%8C%96%E7%AB%99/19622416?fromModule=lemma_inlink"
+    ]
+  },
+  "南安北": {
+    "totalT": 5,
+    "layout": "S1 T T S2",
+    "p": 2,
+    "t": 4,
+    "note": "验收报告规模栏为5线，备注为两台夹四线。仅画台间四线，正线及第五线位置待核。面号按客运记录推定。",
+    "url": "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+    "urls": [
+      "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+      "https://www.mnw.cn/nanan/news/2727954.html"
+    ]
+  },
+  "永春": {
+    "layout": "S1 T T S2",
+    "p": 2,
+    "t": 4,
+    "note": "验收报告列两台夹四线，面号按客运记录推定。兴泉铁路为单线，正线股道序号未核实。",
+    "url": "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+    "urls": [
+      "https://oss.yanshougs.com/upload/97b36202207042335284959.pdf#page=23",
+      "https://bkso.baidu.com/item/%E6%B0%B8%E6%98%A5%E7%AB%99/19869675?fromModule=lemma_inlink"
+    ]
+  },
+  "长汀南": {
+    "layout": "S? M M I?,? S?",
+    "p": 3,
+    "t": 6,
+    "note": "合计赣瑞龙场和既有赣龙线，按地图截面绘 3 台 6 线，其中中间为岛台。原表仅列 2 台 4 线，其配线图标 3、6，客运记录为 3、4。保留无编号的临台面。",
+    "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B1%80%E5%8D%97%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B1%80%E5%8D%97%E7%AB%99",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%95%BF%E6%B1%80%E5%8D%97",
+      "https://www.openstreetmap.org/#map=17/25.7693/116.3528",
+      "https://bkso.baidu.com/item/%E9%95%BF%E6%B1%80%E5%8D%97%E7%AB%99/0?fromModule=lemma_inlink"
+    ]
+  },
+  "古田会址": {
+    "layout": "S1 M M I2,3 M",
+    "p": 2,
+    "t": 6,
+    "note": "按基本台1号推定面序。地图所示股道为3、Ⅰ、Ⅱ、4、6、8，道岔接入后含最外侧龙龙高速线。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%8F%A4%E7%94%B0%E4%BC%9A%E5%9D%80",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%8F%A4%E7%94%B0%E4%BC%9A%E5%9D%80",
+      "https://www.openstreetmap.org/#map=17/25.18709/116.76757",
+      "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E4%BC%9A%E5%9D%80%E7%AB%99"
+    ]
+  },
+  "冠豸山": {
+    "p": 2,
+    "t": 4,
+    "note": "清冠线基本站台和中间站台各一座，四条到发线含正线。仅核到1面，未确认另一站台型式或正线位置。",
+    "url": "https://www.thepaper.cn/newsDetail_forward_14335900",
+    "urls": [
+      "https://www.thepaper.cn/newsDetail_forward_14335900",
+      "https://bkso.baidu.com/item/%E5%86%A0%E8%B1%B8%E5%B1%B1%E7%AB%99/10302160?fromModule=lemma_inlink",
+      "https://zh.wikipedia.org/wiki/%E5%86%A0%E8%B1%B8%E5%B1%B1%E7%AB%99"
+    ]
+  },
+  "龙岩": {
+    "layout": "S1 I2,3 I4,5 M I6,7 I8,9 M M S10",
+    "p": 6,
+    "t": 13,
+    "note": "站场图显示1和10为侧台，2至9共用四座岛台，5/6间一条、9/10间两条独立正线。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%BE%99%E5%B2%A9",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E9%BE%99%E5%B2%A9",
+      "https://bkso.baidu.com/item/%E9%BE%99%E5%B2%A9%E7%AB%99/4068144",
+      "https://www.openstreetmap.org/#map=17/25.10006/117.00063"
+    ]
+  },
+  "漳平西": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "南龙线2台4线，含两条正线和两条到发线。根据本站1、2面记录推定次序。",
+    "url": "https://bkso.baidu.com/item/%E6%BC%B3%E5%B9%B3%E8%A5%BF%E7%AB%99/12707125?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E6%BC%B3%E5%B9%B3%E8%A5%BF%E7%AB%99/12707125?fromModule=lemma_inlink",
+      "https://zh.wikipedia.org/wiki/%E6%BC%B3%E5%B9%B3%E8%A5%BF%E7%AB%99"
+    ]
+  },
+  "冠豸山南": {
+    "layout": "S1 M M I2,3 M T T",
+    "p": 2,
+    "t": 8,
+    "note": "横截面自基本台起，赣瑞龙双线位于两座站台间。从岛台向外有赣龙线和两条站线。3号面按连续编号推定。",
+    "url": "https://bkso.baidu.com/item/%E5%86%A0%E8%B1%B8%E5%B1%B1%E5%8D%97%E7%AB%99/56987162?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E5%86%A0%E8%B1%B8%E5%B1%B1%E5%8D%97%E7%AB%99/56987162?fromModule=lemma_inlink",
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E5%86%A0%E8%B1%B8%E5%B1%B1%E5%8D%97",
+      "https://www.openstreetmap.org/#map=17/25.5271/116.67484"
+    ]
+  },
+  "上杭": {
+    "layout": "I1,2 M M I3,4",
+    "p": 2,
+    "t": 6,
+    "note": "两座岛式站台。龙龙高速线两条正线居中，按站房侧起排面号。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E4%B8%8A%E6%9D%AD",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E4%B8%8A%E6%9D%AD",
+      "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%9D%AD%E7%AB%99",
+      "https://www.openstreetmap.org/#map=17/25.07601/116.39111"
+    ]
+  },
+  "双洋": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "南龙线2台4线，含两条正线及两条到发线。根据本站1、2面记录推定次序。",
+    "url": "https://bkso.baidu.com/item/%E5%8F%8C%E6%B4%8B%E7%AB%99/0?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E5%8F%8C%E6%B4%8B%E7%AB%99/0?fromModule=lemma_inlink",
+      "https://zh.wikipedia.org/wiki/%E5%8F%8C%E6%B4%8B%E7%AB%99"
+    ]
+  },
+  "武平": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "两座站台，共两条邻台轨道，龙龙高速线正线居中。",
+    "url": "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%AD%A6%E5%B9%B3",
+    "urls": [
+      "https://www.china-emu.cn/RailRoads/Station/?Station=%E6%AD%A6%E5%B9%B3",
+      "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%B9%B3%E7%AB%99",
+      "https://www.openstreetmap.org/#map=17/24.99471/116.21486"
+    ]
+  },
+  "永定": {
+    "p": 2,
+    "t": 4,
+    "note": "旧资料列两个低站台及四股道，其中第四道为货物线。面号和客运股道位置无从确认。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%9A%E7%AB%99",
+    "urls": [
+      "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%9A%E7%AB%99",
+      "https://www.openstreetmap.org/#map=17/24.73768/116.73932"
+    ]
+  },
+  "雁石南": {
+    "layout": "S1 M M S2",
+    "p": 2,
+    "t": 4,
+    "note": "南龙线两侧台，按含两条正线和两条到发线计4线。另有资料仅列2线。",
+    "url": "https://bkso.baidu.com/item/%E9%9B%81%E7%9F%B3%E5%8D%97%E7%AB%99/22611944?fromModule=lemma_inlink",
+    "urls": [
+      "https://bkso.baidu.com/item/%E9%9B%81%E7%9F%B3%E5%8D%97%E7%AB%99/22611944?fromModule=lemma_inlink",
+      "https://zh.wikipedia.org/wiki/%E9%9B%81%E7%9F%B3%E5%8D%97%E7%AB%99"
+    ]
+  }
+}
